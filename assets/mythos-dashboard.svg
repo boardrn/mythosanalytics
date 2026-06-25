@@ -1,0 +1,20 @@
+<svg width="720" height="520" viewBox="0 0 720 520" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="720" height="520" rx="34" fill="#080B16"/>
+  <rect x="34" y="34" width="652" height="452" rx="28" fill="#0C1224" stroke="rgba(255,255,255,.14)"/>
+  <circle cx="68" cy="67" r="8" fill="#FF5D7A"/><circle cx="94" cy="67" r="8" fill="#F5C76B"/><circle cx="120" cy="67" r="8" fill="#61FFB5"/>
+  <rect x="54" y="105" width="250" height="160" rx="22" fill="url(#g1)" opacity=".24" stroke="rgba(245,199,107,.35)"/>
+  <path d="M78 225C103 176 126 193 150 160C184 113 211 169 282 130" stroke="#F5C76B" stroke-width="6" stroke-linecap="round"/>
+  <circle cx="150" cy="160" r="9" fill="#F5C76B"/><circle cx="282" cy="130" r="9" fill="#5AE4FF"/>
+  <rect x="330" y="105" width="336" height="160" rx="22" fill="rgba(255,255,255,.055)" stroke="rgba(255,255,255,.13)"/>
+  <text x="354" y="145" fill="#F6F7FB" font-size="24" font-family="Arial" font-weight="700">NEW LEAD ALERT</text>
+  <text x="354" y="184" fill="#AEB7CC" font-size="18" font-family="Arial">Mike · Chilliwack · Generator service</text>
+  <text x="354" y="220" fill="#61FFB5" font-size="18" font-family="Arial" font-weight="700">SMS delivered to owner phone</text>
+  <rect x="54" y="296" width="612" height="146" rx="22" fill="rgba(255,255,255,.05)" stroke="rgba(255,255,255,.13)"/>
+  <rect x="82" y="333" width="90" height="72" rx="14" fill="#151D36"/><rect x="194" y="333" width="90" height="72" rx="14" fill="#151D36"/><rect x="306" y="333" width="90" height="72" rx="14" fill="#151D36"/><rect x="418" y="333" width="90" height="72" rx="14" fill="#151D36"/><rect x="530" y="333" width="90" height="72" rx="14" fill="#151D36"/>
+  <path d="M108 383L130 358L151 377" stroke="#5AE4FF" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M219 380L239 354L261 385" stroke="#F5C76B" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M330 384H373" stroke="#61FFB5" stroke-width="5" stroke-linecap="round"/>
+  <path d="M449 386C449 361 477 353 491 373" stroke="#8468FF" stroke-width="5" stroke-linecap="round"/>
+  <path d="M553 383L575 355L598 383" stroke="#F08F4F" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+  <defs><linearGradient id="g1" x1="54" y1="105" x2="304" y2="265"><stop stop-color="#F5C76B"/><stop offset="1" stop-color="#8468FF"/></linearGradient></defs>
+</svg>
